@@ -1,3 +1,3 @@
 # Welcome to the SEE wiki!
 
-- Installation:
+- [Installation](https://github.com/Henrisen/see/wiki/Installation)
