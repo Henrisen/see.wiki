@@ -1,5 +1,3 @@
-# Usage
-
 ## Open a File
 
 ```bash
